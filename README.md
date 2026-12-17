@@ -8,7 +8,7 @@ Me chamo Lucas Henrique Clemente Santos, tenho 19 anos e sou natural de São Mig
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&labelColor=000000)](https://www.linkedin.com/in/lucas-henrique-b59160301/)
 [![E-mail](https://img.shields.io/badge/E--MAIL-ENVIAR-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:henriquelucassmc@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-SEU__USUARIO-2D333B?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/LucasHenriqueClementeSantos)
+[![GitHub](https://img.shields.io/badge/GITHUB-LucasHenriqueClementeSantos-2D333B?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/LucasHenriqueClementeSantos)
 
 ---
 
