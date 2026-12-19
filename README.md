@@ -2,7 +2,7 @@
 
 **`Estudante Ciência da Computação`**
 
-Me chamo Lucas Henrique Clemente Santos, tenho 19 anos e sou natural de São Miguel dos Campos. Concluí o ensino médio na Escola de Educação Básica Construtivista. Atualmente, estou cursando Ciência da Computação na Instituição Maurício de Nassau(Uninassau) de Maceió. Sou apaixonado por tecnologia dando meus primeiros passos, e com o objetico em atuar na área de Engenharia de Dados. Tenho interesse em entender como os dados são coletados, organizados e transformados em informação útil. Uso este GitHub para registrar meus estudos e projetos.
+Me chamo Lucas Henrique Clemente Santos, tenho 19 anos e sou natural de São Miguel dos Campos. Concluí o ensino médio na Escola de Educação Básica Construtivista. Atualmente, estou cursando Ciência da Computação na Instituição Maurício de Nassau(Uninassau) de Maceió. Sou apaixonado por tecnologia e estou dando meus primeiros passos, com o objetivo em atuar na área de Engenharia de Dados. Tenho interesse em entender como os dados são coletados, organizados e transformados em informação útil. Uso este GitHub para registrar meus estudos e projetos.
 
 ## 📫 Contato
 
